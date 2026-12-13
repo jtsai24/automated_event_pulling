@@ -98,3 +98,5 @@ Existing longer-range official pages for PyCascades,FHE,NorthwestQuantumDay,AICo
 
 The combined report, this audit, README latest-report links and generated docs/index.html are published atomically; older reports are preserved. Validation checks fourweeklysections,all28dates,title/date/organizeruniqueness,42HTMLtablerows,uniqueanchors andnoNotion/privatecontentinthepubliceventreport. Existingdaydisclosures,eventcounts,conferencesectionandweeknavigationare retained. Finaldeploymentoutcome appears in the run response.
 
+
+The initial Pages run uploaded its artifact successfully but failed to retrieve artifact metadata. Retrying the combined build/deploy job created two identically named artifacts and was rejected. A fresh publication commit starts a separate run, avoiding the duplicate-artifact state. Final live-site verification is reported in the run response.
