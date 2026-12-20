@@ -6,7 +6,9 @@ This project publishes regularly updated reports of career, AI, software, and te
 
 The website is hosted on **GitHub Pages** and uses **events.jimmytsai.org** as its custom-domain alias. Markdown versions and past reports remain available below.
 
-- [Latest report: December 14, 2026–January 10, 2027 — completed with source gaps](reports/2026-12-13%20-%20Career%20AI%20Events%20for%20December%2014%E2%80%93January%2010.md)
+- [Latest report: December 21, 2026–January 17, 2027 — completed with source gaps](reports/2026-12-20%20-%20Career%20AI%20Events%20for%20December%2021%E2%80%93January%2017.md)
+- [December 20 source audit and run summary](reports/2026-12-20%20-%20Run%20Summary.md)
+- [Previous report: December 14, 2026–January 10, 2027 — completed with source gaps](reports/2026-12-13%20-%20Career%20AI%20Events%20for%20December%2014%E2%80%93January%2010.md)
 - [December 13 source audit and run summary](reports/2026-12-13%20-%20Run%20Summary.md)
 - [Previous report: December 7, 2026–January 3, 2027 — completed with source gaps](reports/2026-12-06%20-%20Career%20AI%20Events%20for%20December%207%E2%80%93January%203.md)
 - [December 6 source audit and run summary](reports/2026-12-06%20-%20Run%20Summary.md)
