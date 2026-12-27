@@ -54,7 +54,7 @@ Before publishing, priority-90+ sources and incomplete sources received organize
 - **January 12 Stripe:** Luma and Meetup descriptions differ on the floor at the same address. Floor remains TBD pending organizer instructions.
 - **January 19 ClickHouse:** date and 5–8 PM found on a dated organizer search result, but individual page access is incomplete and venue is TBD.
 - **January 20 Python Talk Night:** Meetup header ends 7:30 PM, agenda has networking to 8 PM. Header retained, discrepancy footnoted.
-- **January 21 Frontiers of AI / Nightly Build / Art + Code / Maptime:** registration details were not fully readable through text retrieval; individual GeekWire schedules were readable. Verify current registration with the linked organizer.
+- **Frontiers of AI (January 21), Nightly Build (January 20), Art + Code (January 6), and Maptime (January 14):** registration details were not fully readable through text retrieval; individual GeekWire schedules were readable. Verify current registration with the linked organizer.
 - **January 23 Ignite //localhost:** official Global AI page gives January 23, 1–5 PM; venue remains marked TBC. A secondary January 16 listing is stale.
 - **Agile Open Northwest:** ticket header ends 4 PM February 20, body says 8 AM–5 PM daily. General admission $350 plus fees; career-transition pricing available. Confirm daily schedule.
 - Seattle AI Week 2027 umbrella and previously recorded October host pages remain unverified this run.
